@@ -4,7 +4,7 @@ Static customer-facing presentation: responsive green and red design, original g
 
 ## Publish
 
-Enable GitHub Pages for the `main` branch at `/ (root)`. A private repository requires an eligible GitHub plan for Pages. The repository stays private while the published preview is public.
+GitHub Pages publishes the `main` branch at `/ (root)`. The repository and website are public, as approved for free hosting. Changes pushed to `main` deploy automatically.
 
 ## Develop
 
